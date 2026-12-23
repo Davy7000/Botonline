@@ -135,10 +135,8 @@
   }
 
   .text-gradient {
-  background: linear-gradient(135deg, #ffffff 0%, #a1a1aa 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+    font-size: 5rem;
+    text-align: center;
   }
 
   .hero-grid {
@@ -219,12 +217,18 @@
 
     li{
         border: 1px solid white;
-        border-radius: 10px;
+        border-radius: 
+        10px;
         margin: 5px;
         padding: 10px;
         background-color:rgba(0, 0, 0, 0);
+        display: flex;
     }
     
+    }
+
+    .lex{
+        color: red;
     }
   </style>
 </head>
@@ -260,10 +264,10 @@
   <div class="container mx-auto px-6 text-center relative z-10">
   <div class="animate-fade-in max-w-4xl mx-auto">
   <h1 class="text-[6em] md:text-[8em] mb-6 mt-16 thunder">
-  <span class="text-gradient">SYNAPSE X</span><span class="text-indigo-500">.</span>
+  <span class="text-gradient">SYNAPSE</span><span class="lex">X</span>
   </h1>
   <p class="text-xl md:text-2xl mb-14 text-muted-foreground max-w-2xl mx-auto font-light">
-  Multi session WhatsApp bot built for Enterprise-grade performance.
+  A multi session WhatsApp bot built for Enterprise-grade performance.
   </p>
   <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
   <button onclick="getSession()" class="glow-button px-8 py-3 rounded-lg font-semibold text-lg tracking-tight">
